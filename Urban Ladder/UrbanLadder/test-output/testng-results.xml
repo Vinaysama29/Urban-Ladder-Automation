@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Login test executed]]>
+    </line>
+    <line>
+      <![CDATA[Social media icons visibility test executed]]>
+    </line>
+    <line>
+      <![CDATA[Help page topics printed and navigated back to Home]]>
+    </line>
+    <line>
+      <![CDATA[Search test completed and top 3 items stored in Excel. Navigated back to Home.]]>
+    </line>
+    <line>
+      <![CDATA[Study Chairs data extracted and stored successfully.]]>
+    </line>
+    <line>
+      <![CDATA[Bookshelves filtering and extraction test executed]]>
+    </line>
+    <line>
+      <![CDATA[Hyderabad store listing test executed and navigated back to Home]]>
+    </line>
+    <line>
+      <![CDATA[Wishlist test executed and navigated back to Home]]>
+    </line>
+    <line>
+      <![CDATA[Checkout flow test executed and navigated back to Home]]>
+    </line>
+    <line>
+      <![CDATA[Starting address validation with valid data]]>
+    </line>
+    <line>
+      <![CDATA[Valid address data filled and verified]]>
+    </line>
+    <line>
+      <![CDATA[Starting address validation with invalid data]]>
+    </line>
+    <line>
+      <![CDATA[Invalid address data filled and error handling verified]]>
+    </line>
+    <line>
+      <![CDATA[Browser closed after test execution]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-09-02T12:14:31 IST" name="UrbanladderSuite" finished-at="2025-09-02T12:16:02 IST" duration-ms="91010">
+    <groups>
+    </groups>
+    <test started-at="2025-09-02T12:14:31 IST" name="UrbanladderTest" finished-at="2025-09-02T12:16:02 IST" duration-ms="91010">
+      <class name="com.urbanladder.tests.UrbanladderTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:14:31 IST" name="setup" finished-at="2025-09-02T12:14:51 IST" duration-ms="19642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginFunctionality()[pri:1, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:14:51 IST" name="testLoginFunctionality" finished-at="2025-09-02T12:15:00 IST" duration-ms="9025" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login test executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testLoginFunctionality -->
+        <test-method signature="testSocialMediaIconsVisibility()[pri:2, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:00 IST" name="testSocialMediaIconsVisibility" finished-at="2025-09-02T12:15:01 IST" duration-ms="1172" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Social media icons visibility test executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testSocialMediaIconsVisibility -->
+        <test-method signature="testHelpPageTopics()[pri:3, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:01 IST" name="testHelpPageTopics" finished-at="2025-09-02T12:15:07 IST" duration-ms="5224" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Help page topics printed and navigated back to Home]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testHelpPageTopics -->
+        <test-method signature="testBeingAtHomeSearch()[pri:4, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:07 IST" name="testBeingAtHomeSearch" finished-at="2025-09-02T12:15:10 IST" duration-ms="3221" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Search test completed and top 3 items stored in Excel. Navigated back to Home.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testBeingAtHomeSearch -->
+        <test-method signature="testStudyChairDetailsExtraction()[pri:5, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:10 IST" name="testStudyChairDetailsExtraction" finished-at="2025-09-02T12:15:15 IST" duration-ms="5537" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Study Chairs data extracted and stored successfully.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testStudyChairDetailsExtraction -->
+        <test-method signature="testBookshelvesFilteringAndExtraction()[pri:6, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:15 IST" name="testBookshelvesFilteringAndExtraction" finished-at="2025-09-02T12:15:23 IST" duration-ms="7286" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Bookshelves filtering and extraction test executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testBookshelvesFilteringAndExtraction -->
+        <test-method signature="testHyderabadStores()[pri:7, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:23 IST" name="testHyderabadStores" finished-at="2025-09-02T12:15:30 IST" duration-ms="7500" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hyderabad store listing test executed and navigated back to Home]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testHyderabadStores -->
+        <test-method signature="testAddProductToWishlist()[pri:8, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:30 IST" name="testAddProductToWishlist" finished-at="2025-09-02T12:15:35 IST" duration-ms="4504" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Wishlist test executed and navigated back to Home]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testAddProductToWishlist -->
+        <test-method signature="testCheckoutFlow()[pri:9, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:35 IST" name="testCheckoutFlow" finished-at="2025-09-02T12:15:50 IST" duration-ms="15672" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Checkout flow test executed and navigated back to Home]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testCheckoutFlow -->
+        <test-method signature="testAddressPageValidationFromExcel()[pri:10, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:50 IST" name="testAddressPageValidationFromExcel" finished-at="2025-09-02T12:15:54 IST" duration-ms="4095" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Starting address validation with valid data]]>
+            </line>
+            <line>
+              <![CDATA[Valid address data filled and verified]]>
+            </line>
+            <line>
+              <![CDATA[Starting address validation with invalid data]]>
+            </line>
+            <line>
+              <![CDATA[Invalid address data filled and error handling verified]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testAddressPageValidationFromExcel -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.urbanladder.tests.UrbanladderTest@616ac46a]" started-at="2025-09-02T12:15:54 IST" name="tearDown" finished-at="2025-09-02T12:16:02 IST" duration-ms="7693" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser closed after test execution]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.urbanladder.tests.UrbanladderTest -->
+    </test> <!-- UrbanladderTest -->
+  </suite> <!-- UrbanladderSuite -->
+</testng-results>

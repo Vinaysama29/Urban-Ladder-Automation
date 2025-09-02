@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-UrbanladderSuite" class="navigator-link">
+              <span class="suite-name border-passed">UrbanladderSuite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-UrbanladderSuite" class="navigator-link ">
+                    <span>C:\Users\2421212\Downloads\cucumber_fp 1\UrbanLadder\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-UrbanladderSuite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-UrbanladderSuite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-UrbanladderSuite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-UrbanladderSuite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-UrbanladderSuite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-UrbanladderSuite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">10 methods,   10 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-UrbanladderSuite" class="hide-methods passed suite-UrbanladderSuite"> (hide)</a> <!-- hide-methods passed suite-UrbanladderSuite -->
+                      <a href="#" panel-name="suite-UrbanladderSuite" class="show-methods passed suite-UrbanladderSuite"> (show)</a> <!-- show-methods passed suite-UrbanladderSuite -->
+                    </span>
+                    <div class="method-list-content passed suite-UrbanladderSuite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testAddProductToWishlist">testAddProductToWishlist</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testAddressPageValidationFromExcel">testAddressPageValidationFromExcel</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testBeingAtHomeSearch">testBeingAtHomeSearch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testBookshelvesFilteringAndExtraction">testBookshelvesFilteringAndExtraction</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testCheckoutFlow">testCheckoutFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testHelpPageTopics">testHelpPageTopics</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testHyderabadStores">testHyderabadStores</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testLoginFunctionality">testLoginFunctionality</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testSocialMediaIconsVisibility">testSocialMediaIconsVisibility</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-UrbanladderSuite" title="com.urbanladder.tests.UrbanladderTest" class="method navigator-link" hash-for-method="testStudyChairDetailsExtraction">testStudyChairDetailsExtraction</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-UrbanladderSuite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-UrbanladderSuite" class="panel UrbanladderSuite">
+          <div class="suite-UrbanladderSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.urbanladder.tests.UrbanladderTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAddProductToWishlist">
+                  </a> <!-- testAddProductToWishlist -->
+                  <span class="method-name">testAddProductToWishlist</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAddressPageValidationFromExcel">
+                  </a> <!-- testAddressPageValidationFromExcel -->
+                  <span class="method-name">testAddressPageValidationFromExcel</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBeingAtHomeSearch">
+                  </a> <!-- testBeingAtHomeSearch -->
+                  <span class="method-name">testBeingAtHomeSearch</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBookshelvesFilteringAndExtraction">
+                  </a> <!-- testBookshelvesFilteringAndExtraction -->
+                  <span class="method-name">testBookshelvesFilteringAndExtraction</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutFlow">
+                  </a> <!-- testCheckoutFlow -->
+                  <span class="method-name">testCheckoutFlow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testHelpPageTopics">
+                  </a> <!-- testHelpPageTopics -->
+                  <span class="method-name">testHelpPageTopics</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testHyderabadStores">
+                  </a> <!-- testHyderabadStores -->
+                  <span class="method-name">testHyderabadStores</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginFunctionality">
+                  </a> <!-- testLoginFunctionality -->
+                  <span class="method-name">testLoginFunctionality</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSocialMediaIconsVisibility">
+                  </a> <!-- testSocialMediaIconsVisibility -->
+                  <span class="method-name">testSocialMediaIconsVisibility</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testStudyChairDetailsExtraction">
+                  </a> <!-- testStudyChairDetailsExtraction -->
+                  <span class="method-name">testStudyChairDetailsExtraction</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-UrbanladderSuite-class-passed -->
+        </div> <!-- panel UrbanladderSuite -->
+        <div panel-name="test-xml-UrbanladderSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\2421212\Downloads\cucumber_fp 1\UrbanLadder\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;UrbanladderSuite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;UrbanladderTest&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.urbanladder.tests.UrbanladderTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- UrbanladderTest --&gt;
+&lt;/suite&gt; &lt;!-- UrbanladderSuite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-UrbanladderSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for UrbanladderSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">UrbanladderTest (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-UrbanladderSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for UrbanladderSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-UrbanladderSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for UrbanladderSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_UrbanladderSuite');
+function tableData_UrbanladderSuite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(10);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testCheckoutFlow')
+data.setCell(0, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(0, 3, 15672);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testLoginFunctionality')
+data.setCell(1, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(1, 3, 9025);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testHyderabadStores')
+data.setCell(2, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(2, 3, 7500);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testBookshelvesFilteringAndExtraction')
+data.setCell(3, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(3, 3, 7286);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testStudyChairDetailsExtraction')
+data.setCell(4, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(4, 3, 5537);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testHelpPageTopics')
+data.setCell(5, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(5, 3, 5224);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testAddProductToWishlist')
+data.setCell(6, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(6, 3, 4504);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testAddressPageValidationFromExcel')
+data.setCell(7, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(7, 3, 4095);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testBeingAtHomeSearch')
+data.setCell(8, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(8, 3, 3221);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testSocialMediaIconsVisibility')
+data.setCell(9, 2, 'com.urbanladder.tests.UrbanladderTest')
+data.setCell(9, 3, 1172);
+window.suiteTableData['UrbanladderSuite']= { tableData: data, tableDiv: 'times-div-UrbanladderSuite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-UrbanladderSuite">
+              </div> <!-- times-div-UrbanladderSuite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-UrbanladderSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for UrbanladderSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testStudyChairDetailsExtraction</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Study Chairs data extracted and stored successfully.</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testLoginFunctionality</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Login test executed</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testAddProductToWishlist</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Wishlist test executed and navigated back to Home</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testCheckoutFlow</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Checkout flow test executed and navigated back to Home</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testHelpPageTopics</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Help page topics printed and navigated back to Home</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testAddressPageValidationFromExcel</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Starting address validation with valid data</span>
+                <span class="reporter-method-output">Valid address data filled and verified</span>
+                <span class="reporter-method-output">Starting address validation with invalid data</span>
+                <span class="reporter-method-output">Invalid address data filled and error handling verified</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testSocialMediaIconsVisibility</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Social media icons visibility test executed</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testBeingAtHomeSearch</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Search test completed and top 3 items stored in Excel. Navigated back to Home.</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testBookshelvesFilteringAndExtraction</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Bookshelves filtering and extraction test executed</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">testHyderabadStores</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Hyderabad store listing test executed and navigated back to Home</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-UrbanladderSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-UrbanladderSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.urbanladder.tests.UrbanladderTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">testLoginFunctionality</span>
+                <span class="method-start">19679 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testSocialMediaIconsVisibility</span>
+                <span class="method-start">28945 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testHelpPageTopics</span>
+                <span class="method-start">30146 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testBeingAtHomeSearch</span>
+                <span class="method-start">35382 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testStudyChairDetailsExtraction</span>
+                <span class="method-start">38611 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testBookshelvesFilteringAndExtraction</span>
+                <span class="method-start">44157 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testHyderabadStores</span>
+                <span class="method-start">51451 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testAddProductToWishlist</span>
+                <span class="method-start">58959 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testCheckoutFlow</span>
+                <span class="method-start">63468 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testAddressPageValidationFromExcel</span>
+                <span class="method-start">79149 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">83250 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
